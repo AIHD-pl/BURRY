@@ -1,69 +1,69 @@
 {
-  "timestamp": "2026-11-30T07:13:13.994425",
+  "timestamp": "2026-12-01T01:30:17.636150",
   "stocks": {
     "NVDA": {
-      "price": 150.49,
-      "change_pct": 0.8,
-      "volume_ratio": 0.42,
-      "five_day_change_pct": 3.09,
+      "price": 152.55,
+      "change_pct": 1.37,
+      "volume_ratio": 0.67,
+      "five_day_change_pct": 21.52,
       "alert": false
     },
     "META": {
-      "price": 628.96,
-      "change_pct": 3.13,
-      "volume_ratio": 0.71,
-      "five_day_change_pct": 5.49,
+      "price": NaN,
+      "change_pct": NaN,
+      "volume_ratio": 1.26,
+      "five_day_change_pct": NaN,
       "alert": false
     },
     "MSFT": {
-      "price": 492.85,
-      "change_pct": 0.6,
-      "volume_ratio": 0.43,
-      "five_day_change_pct": -1.09,
+      "price": 487.2,
+      "change_pct": -1.15,
+      "volume_ratio": 1.45,
+      "five_day_change_pct": 0.55,
       "alert": false
     },
     "GOOGL": {
-      "price": 274.96,
-      "change_pct": 0.68,
-      "volume_ratio": 0.58,
-      "five_day_change_pct": 0.84,
-      "alert": false
+      "price": 295.16,
+      "change_pct": 7.35,
+      "volume_ratio": 1.84,
+      "five_day_change_pct": 11.26,
+      "alert": true
     },
     "AMZN": {
-      "price": 254.12,
-      "change_pct": 3.96,
-      "volume_ratio": 0.56,
-      "five_day_change_pct": -1.26,
+      "price": 258.74,
+      "change_pct": 1.82,
+      "volume_ratio": 0.95,
+      "five_day_change_pct": 4.83,
       "alert": false
     },
     "ORCL": {
-      "price": 107.13,
-      "change_pct": 3.13,
-      "volume_ratio": 0.54,
-      "five_day_change_pct": -3.11,
+      "price": 110.44,
+      "change_pct": 3.09,
+      "volume_ratio": 1.26,
+      "five_day_change_pct": 9.14,
       "alert": false
     },
     "SOXX": {
-      "price": 134.07,
-      "change_pct": 4.76,
-      "volume_ratio": 0.75,
-      "five_day_change_pct": -2.81,
+      "price": 137.91,
+      "change_pct": 2.86,
+      "volume_ratio": 0.68,
+      "five_day_change_pct": 11.76,
       "alert": false
     },
     "MU": {
-      "price": 646.95,
-      "change_pct": 7.6,
-      "volume_ratio": 0.69,
-      "five_day_change_pct": -6.3,
-      "alert": true
+      "price": 690.46,
+      "change_pct": 6.73,
+      "volume_ratio": 1.06,
+      "five_day_change_pct": 16.14,
+      "alert": false
     }
   },
   "gpu": {
     "current": {
-      "H100 SXM": 3.1,
-      "H200": 6.64,
-      "B200": 9.42,
-      "A100 SXM4": 1.02
+      "H100 SXM": 3.11,
+      "H200": 7.03,
+      "B200": 9.11,
+      "A100 SXM4": 0.96
     },
     "alerts": [],
     "history_points": 1
@@ -134,6 +134,6 @@
     "alerts": []
   },
   "all_alerts": [
-    "MU: ruch +7.6% | Cena: $646.95"
+    "GOOGL: ruch +7.3% | Cena: $295.16"
   ]
 }
