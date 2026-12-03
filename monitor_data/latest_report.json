@@ -1,69 +1,69 @@
 {
-  "timestamp": "2026-12-02T01:43:59.568358",
+  "timestamp": "2026-12-03T06:40:13.806218",
   "stocks": {
     "NVDA": {
-      "price": NaN,
-      "change_pct": NaN,
-      "volume_ratio": 0.56,
-      "five_day_change_pct": NaN,
+      "price": 151.72,
+      "change_pct": -3.0,
+      "volume_ratio": 0.52,
+      "five_day_change_pct": -2.2,
       "alert": false
     },
     "META": {
-      "price": NaN,
-      "change_pct": NaN,
-      "volume_ratio": 0.93,
-      "five_day_change_pct": NaN,
+      "price": 646.3,
+      "change_pct": -0.26,
+      "volume_ratio": 0.74,
+      "five_day_change_pct": 9.58,
       "alert": false
     },
     "MSFT": {
-      "price": NaN,
-      "change_pct": NaN,
-      "volume_ratio": 1.19,
-      "five_day_change_pct": NaN,
+      "price": 476.54,
+      "change_pct": 0.23,
+      "volume_ratio": 0.78,
+      "five_day_change_pct": -3.95,
       "alert": false
     },
     "GOOGL": {
-      "price": NaN,
-      "change_pct": NaN,
-      "volume_ratio": 0.99,
-      "five_day_change_pct": NaN,
+      "price": 291.63,
+      "change_pct": -2.78,
+      "volume_ratio": 0.82,
+      "five_day_change_pct": 4.51,
       "alert": false
     },
     "AMZN": {
-      "price": NaN,
-      "change_pct": NaN,
-      "volume_ratio": 1.18,
-      "five_day_change_pct": NaN,
+      "price": 262.47,
+      "change_pct": -0.0,
+      "volume_ratio": 1.14,
+      "five_day_change_pct": 4.04,
       "alert": false
     },
     "ORCL": {
-      "price": NaN,
-      "change_pct": NaN,
-      "volume_ratio": 0.89,
-      "five_day_change_pct": NaN,
+      "price": 107.19,
+      "change_pct": -1.87,
+      "volume_ratio": 0.81,
+      "five_day_change_pct": -2.11,
       "alert": false
     },
     "SOXX": {
-      "price": NaN,
-      "change_pct": NaN,
-      "volume_ratio": 0.83,
-      "five_day_change_pct": NaN,
+      "price": 141.16,
+      "change_pct": -2.55,
+      "volume_ratio": 0.63,
+      "five_day_change_pct": 9.75,
       "alert": false
     },
     "MU": {
-      "price": NaN,
-      "change_pct": NaN,
-      "volume_ratio": 0.9,
-      "five_day_change_pct": NaN,
+      "price": 719.51,
+      "change_pct": -1.65,
+      "volume_ratio": 0.79,
+      "five_day_change_pct": 14.25,
       "alert": false
     }
   },
   "gpu": {
     "current": {
-      "H100 SXM": 2.6,
-      "H200": 6.46,
-      "B200": 8.94,
-      "A100 SXM4": 1.02
+      "H100 SXM": 2.7,
+      "H200": 6.72,
+      "B200": 8.9,
+      "A100 SXM4": 0.99
     },
     "alerts": [],
     "history_points": 1
@@ -75,13 +75,6 @@
           "form": "8-K",
           "date": "2026-11-23",
           "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
-          "is_new": true,
-          "keyword_hits": []
-        },
-        {
-          "form": "8-K",
-          "date": "2026-11-12",
-          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526458525/d177728d8k.htm",
           "is_new": true,
           "keyword_hits": []
         }
@@ -118,13 +111,6 @@
           "form": "8-K",
           "date": "2026-11-17",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
-          "is_new": true,
-          "keyword_hits": []
-        },
-        {
-          "form": "8-K",
-          "date": "2026-11-12",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
           "is_new": true,
           "keyword_hits": []
         }
