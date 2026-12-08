@@ -1,69 +1,69 @@
 {
-  "timestamp": "2026-12-07T07:11:37.441854",
+  "timestamp": "2026-12-08T01:37:28.084781",
   "stocks": {
     "NVDA": {
-      "price": 138.81,
-      "change_pct": -7.81,
-      "volume_ratio": 0.92,
-      "five_day_change_pct": -7.61,
-      "alert": true
+      "price": NaN,
+      "change_pct": NaN,
+      "volume_ratio": 0.97,
+      "five_day_change_pct": NaN,
+      "alert": false
     },
     "META": {
-      "price": 625.7,
-      "change_pct": -0.29,
-      "volume_ratio": 0.85,
-      "five_day_change_pct": -0.52,
+      "price": NaN,
+      "change_pct": NaN,
+      "volume_ratio": 1.08,
+      "five_day_change_pct": NaN,
       "alert": false
     },
     "MSFT": {
-      "price": 450.0,
-      "change_pct": -3.66,
-      "volume_ratio": 0.98,
-      "five_day_change_pct": -8.69,
+      "price": NaN,
+      "change_pct": NaN,
+      "volume_ratio": 0.82,
+      "five_day_change_pct": NaN,
       "alert": false
     },
     "GOOGL": {
-      "price": 285.39,
-      "change_pct": -2.17,
-      "volume_ratio": 0.69,
-      "five_day_change_pct": 3.79,
+      "price": NaN,
+      "change_pct": NaN,
+      "volume_ratio": 0.63,
+      "five_day_change_pct": NaN,
       "alert": false
     },
     "AMZN": {
-      "price": 254.52,
-      "change_pct": -1.65,
-      "volume_ratio": 0.76,
-      "five_day_change_pct": 0.16,
+      "price": NaN,
+      "change_pct": NaN,
+      "volume_ratio": 0.64,
+      "five_day_change_pct": NaN,
       "alert": false
     },
     "ORCL": {
-      "price": 97.52,
-      "change_pct": -9.44,
-      "volume_ratio": 1.84,
-      "five_day_change_pct": -8.97,
-      "alert": true
+      "price": NaN,
+      "change_pct": NaN,
+      "volume_ratio": 1.17,
+      "five_day_change_pct": NaN,
+      "alert": false
     },
     "SOXX": {
-      "price": 137.6,
-      "change_pct": -6.59,
-      "volume_ratio": 0.92,
-      "five_day_change_pct": 2.63,
+      "price": NaN,
+      "change_pct": NaN,
+      "volume_ratio": 0.84,
+      "five_day_change_pct": NaN,
       "alert": false
     },
     "MU": {
-      "price": 727.08,
-      "change_pct": -4.47,
-      "volume_ratio": 0.87,
-      "five_day_change_pct": 12.39,
+      "price": NaN,
+      "change_pct": NaN,
+      "volume_ratio": 0.78,
+      "five_day_change_pct": NaN,
       "alert": false
     }
   },
   "gpu": {
     "current": {
-      "H100 SXM": 3.23,
-      "H200": 5.76,
-      "B200": 8.63,
-      "A100 SXM4": 0.9
+      "H100 SXM": 2.81,
+      "H200": 5.81,
+      "B200": 8.68,
+      "A100 SXM4": 0.91
     },
     "alerts": [],
     "history_points": 1
@@ -114,21 +114,11 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
           "is_new": true,
           "keyword_hits": []
-        },
-        {
-          "form": "8-K",
-          "date": "2026-11-17",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
-          "is_new": true,
-          "keyword_hits": []
         }
       ],
       "MU": []
     },
     "alerts": []
   },
-  "all_alerts": [
-    "NVDA: ruch -7.8% | Cena: $138.81",
-    "ORCL: ruch -9.4% | Cena: $97.52"
-  ]
+  "all_alerts": []
 }
