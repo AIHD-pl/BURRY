@@ -1,69 +1,69 @@
 {
-  "timestamp": "2026-12-10T13:49:32.648382",
+  "timestamp": "2026-12-11T09:00:26.144188",
   "stocks": {
     "NVDA": {
-      "price": 132.82,
-      "change_pct": 2.28,
-      "volume_ratio": 0.99,
-      "five_day_change_pct": -12.46,
+      "price": 125.57,
+      "change_pct": -5.46,
+      "volume_ratio": 1.02,
+      "five_day_change_pct": -16.6,
       "alert": false
     },
     "META": {
-      "price": 651.17,
-      "change_pct": -1.43,
-      "volume_ratio": 0.84,
-      "five_day_change_pct": 0.75,
+      "price": 649.34,
+      "change_pct": -0.28,
+      "volume_ratio": 1.05,
+      "five_day_change_pct": 3.48,
       "alert": false
     },
     "MSFT": {
-      "price": 457.89,
-      "change_pct": -3.98,
-      "volume_ratio": 1.03,
-      "five_day_change_pct": -3.91,
+      "price": 441.6,
+      "change_pct": -3.56,
+      "volume_ratio": 0.99,
+      "five_day_change_pct": -5.46,
       "alert": false
     },
     "GOOGL": {
-      "price": 282.54,
-      "change_pct": -0.71,
-      "volume_ratio": 0.86,
-      "five_day_change_pct": -3.04,
+      "price": 271.98,
+      "change_pct": -3.74,
+      "volume_ratio": 0.99,
+      "five_day_change_pct": -6.69,
       "alert": false
     },
     "AMZN": {
-      "price": 257.55,
-      "change_pct": -0.72,
-      "volume_ratio": 0.67,
-      "five_day_change_pct": -1.87,
+      "price": 249.89,
+      "change_pct": -2.97,
+      "volume_ratio": 0.91,
+      "five_day_change_pct": -3.44,
       "alert": false
     },
     "ORCL": {
-      "price": 99.35,
-      "change_pct": 2.23,
-      "volume_ratio": 0.86,
-      "five_day_change_pct": -7.31,
+      "price": 96.76,
+      "change_pct": -2.61,
+      "volume_ratio": 1.1,
+      "five_day_change_pct": -10.15,
       "alert": false
     },
     "SOXX": {
-      "price": 135.55,
-      "change_pct": 3.51,
-      "volume_ratio": 0.77,
-      "five_day_change_pct": -3.97,
+      "price": 128.74,
+      "change_pct": -5.02,
+      "volume_ratio": 1.36,
+      "five_day_change_pct": -12.6,
       "alert": false
     },
     "MU": {
-      "price": 739.08,
-      "change_pct": 11.11,
-      "volume_ratio": 1.41,
-      "five_day_change_pct": 2.72,
-      "alert": true
+      "price": 709.77,
+      "change_pct": -3.97,
+      "volume_ratio": 1.32,
+      "five_day_change_pct": -6.74,
+      "alert": false
     }
   },
   "gpu": {
     "current": {
-      "H100 SXM": 2.92,
-      "H200": 6.34,
-      "B200": 8.59,
-      "A100 SXM4": 0.96
+      "H100 SXM": 2.6,
+      "H200": 6.58,
+      "B200": 8.56,
+      "A100 SXM4": 0.97
     },
     "alerts": [],
     "history_points": 1
@@ -113,15 +113,7 @@
           "keyword_hits": []
         }
       ],
-      "ORCL": [
-        {
-          "form": "8-K",
-          "date": "2026-11-20",
-          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526470351/orcl-20261118.htm",
-          "is_new": true,
-          "keyword_hits": []
-        }
-      ],
+      "ORCL": [],
       "NVDA": [
         {
           "form": "10-Q",
@@ -129,8 +121,8 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
           "is_new": true,
           "keyword_hits": [
-            "useful\\s+life",
-            "write[- ]?down"
+            "write[- ]?down",
+            "useful\\s+life"
           ]
         },
         {
@@ -151,11 +143,10 @@
       "MU": []
     },
     "alerts": [
-      "SEC NVDA | Nowy 10-Q (2026-12-09) zawiera frazy związane z amortyzacją: useful\\s+life, write[- ]?down\nLink: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      "SEC NVDA | Nowy 10-Q (2026-12-09) zawiera frazy związane z amortyzacją: write[- ]?down, useful\\s+life\nLink: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
     ]
   },
   "all_alerts": [
-    "MU: ruch +11.1% | Cena: $739.08",
-    "SEC NVDA | Nowy 10-Q (2026-12-09) zawiera frazy związane z amortyzacją: useful\\s+life, write[- ]?down\nLink: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+    "SEC NVDA | Nowy 10-Q (2026-12-09) zawiera frazy związane z amortyzacją: write[- ]?down, useful\\s+life\nLink: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
   ]
 }
