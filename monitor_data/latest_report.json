@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T12:33:00.975751",
+  "timestamp": "2026-12-14T07:31:02.775643",
   "stocks": {
     "NVDA": {
       "price": 127.53,
@@ -60,10 +60,10 @@
   },
   "gpu": {
     "current": {
-      "H100 SXM": 3.03,
-      "H200": 5.75,
-      "B200": 8.54,
-      "A100 SXM4": 0.92
+      "H100 SXM": 2.72,
+      "H200": 5.59,
+      "B200": 8.5,
+      "A100 SXM4": 0.94
     },
     "alerts": [],
     "history_points": 1
@@ -75,13 +75,6 @@
           "form": "8-K",
           "date": "2026-12-08",
           "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
-          "is_new": true,
-          "keyword_hits": []
-        },
-        {
-          "form": "8-K",
-          "date": "2026-11-23",
-          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
           "is_new": true,
           "keyword_hits": []
         }
@@ -121,8 +114,8 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
           "is_new": true,
           "keyword_hits": [
-            "useful\\s+life",
-            "write[- ]?down"
+            "write[- ]?down",
+            "useful\\s+life"
           ]
         },
         {
@@ -131,22 +124,15 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
           "is_new": true,
           "keyword_hits": []
-        },
-        {
-          "form": "8-K",
-          "date": "2026-11-23",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
-          "is_new": true,
-          "keyword_hits": []
         }
       ],
       "MU": []
     },
     "alerts": [
-      "SEC NVDA | Nowy 10-Q (2026-12-09) zawiera frazy związane z amortyzacją: useful\\s+life, write[- ]?down\nLink: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      "SEC NVDA | Nowy 10-Q (2026-12-09) zawiera frazy związane z amortyzacją: write[- ]?down, useful\\s+life\nLink: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
     ]
   },
   "all_alerts": [
-    "SEC NVDA | Nowy 10-Q (2026-12-09) zawiera frazy związane z amortyzacją: useful\\s+life, write[- ]?down\nLink: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+    "SEC NVDA | Nowy 10-Q (2026-12-09) zawiera frazy związane z amortyzacją: write[- ]?down, useful\\s+life\nLink: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
   ]
 }
