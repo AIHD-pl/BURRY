@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T04:40:33.322001",
+  "timestamp": "2026-12-18T12:16:05.741400",
   "stocks": {
     "NVDA": {
       "price": 137.77,
@@ -9,10 +9,10 @@
       "alert": true
     },
     "META": {
-      "price": NaN,
-      "change_pct": NaN,
+      "price": 703.8,
+      "change_pct": 3.82,
       "volume_ratio": 1.11,
-      "five_day_change_pct": NaN,
+      "five_day_change_pct": 8.47,
       "alert": false
     },
     "MSFT": {
@@ -60,9 +60,9 @@
   },
   "gpu": {
     "current": {
-      "H100 SXM": 2.52,
-      "H200": 5.0,
-      "B200": 8.3,
+      "H100 SXM": 2.49,
+      "H200": 5.11,
+      "B200": 8.24,
       "A100 SXM4": 0.94
     },
     "alerts": [],
@@ -106,8 +106,8 @@
           "is_new": true,
           "keyword_hits": [
             "useful\\s+life",
-            "depreciation\\s+(?:period|schedule|expense)",
-            "estimated\\s+useful\\s+lives"
+            "estimated\\s+useful\\s+lives",
+            "depreciation\\s+(?:period|schedule|expense)"
           ]
         },
         {
@@ -139,6 +139,15 @@
       ],
       "MU": [
         {
+          "form": "10-Q",
+          "date": "2026-12-18",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+          "is_new": true,
+          "keyword_hits": [
+            "depreciation\\s+(?:period|schedule|expense)"
+          ]
+        },
+        {
           "form": "8-K",
           "date": "2026-12-17",
           "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm",
@@ -148,15 +157,17 @@
       ]
     },
     "alerts": [
-      "SEC ORCL | Nowy 10-Q (2026-12-15) zawiera frazy związane z amortyzacją: useful\\s+life, depreciation\\s+(?:period|schedule|expense), estimated\\s+useful\\s+lives\nLink: https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
-      "SEC NVDA | Nowy 10-Q (2026-12-09) zawiera frazy związane z amortyzacją: useful\\s+life, write[- ]?down\nLink: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      "SEC ORCL | Nowy 10-Q (2026-12-15) zawiera frazy związane z amortyzacją: useful\\s+life, estimated\\s+useful\\s+lives, depreciation\\s+(?:period|schedule|expense)\nLink: https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+      "SEC NVDA | Nowy 10-Q (2026-12-09) zawiera frazy związane z amortyzacją: useful\\s+life, write[- ]?down\nLink: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "SEC MU | Nowy 10-Q (2026-12-18) zawiera frazy związane z amortyzacją: depreciation\\s+(?:period|schedule|expense)\nLink: https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
     ]
   },
   "all_alerts": [
     "NVDA: ruch +11.8% | Cena: $137.77",
     "SOXX: ruch +8.7% | Cena: $148.78",
     "MU: ruch +7.2% | Cena: $859.81",
-    "SEC ORCL | Nowy 10-Q (2026-12-15) zawiera frazy związane z amortyzacją: useful\\s+life, depreciation\\s+(?:period|schedule|expense), estimated\\s+useful\\s+lives\nLink: https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
-    "SEC NVDA | Nowy 10-Q (2026-12-09) zawiera frazy związane z amortyzacją: useful\\s+life, write[- ]?down\nLink: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+    "SEC ORCL | Nowy 10-Q (2026-12-15) zawiera frazy związane z amortyzacją: useful\\s+life, estimated\\s+useful\\s+lives, depreciation\\s+(?:period|schedule|expense)\nLink: https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+    "SEC NVDA | Nowy 10-Q (2026-12-09) zawiera frazy związane z amortyzacją: useful\\s+life, write[- ]?down\nLink: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "SEC MU | Nowy 10-Q (2026-12-18) zawiera frazy związane z amortyzacją: depreciation\\s+(?:period|schedule|expense)\nLink: https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
   ]
 }
