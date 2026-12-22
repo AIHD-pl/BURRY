@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T00:13:39.576730",
+  "timestamp": "2026-12-22T13:43:22.260209",
   "stocks": {
     "NVDA": {
       "price": 141.44,
@@ -18,7 +18,7 @@
     "MSFT": {
       "price": 458.76,
       "change_pct": 1.46,
-      "volume_ratio": 0.84,
+      "volume_ratio": 0.87,
       "five_day_change_pct": 7.14,
       "alert": false
     },
@@ -32,7 +32,7 @@
     "AMZN": {
       "price": 269.62,
       "change_pct": 1.98,
-      "volume_ratio": 0.94,
+      "volume_ratio": 0.95,
       "five_day_change_pct": 6.45,
       "alert": false
     },
@@ -46,23 +46,23 @@
     "SOXX": {
       "price": 147.52,
       "change_pct": -0.82,
-      "volume_ratio": 1.04,
+      "volume_ratio": 1.05,
       "five_day_change_pct": 14.21,
       "alert": false
     },
     "MU": {
       "price": 800.0,
       "change_pct": -0.79,
-      "volume_ratio": 0.61,
+      "volume_ratio": 0.62,
       "five_day_change_pct": 8.16,
       "alert": false
     }
   },
   "gpu": {
     "current": {
-      "H100 SXM": 2.67,
-      "H200": 4.11,
-      "B200": 7.88,
+      "H100 SXM": 2.74,
+      "H200": 4.86,
+      "B200": 7.86,
       "A100 SXM4": 0.95
     },
     "alerts": [],
