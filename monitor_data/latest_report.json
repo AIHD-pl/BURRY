@@ -1,69 +1,69 @@
 {
-  "timestamp": "2026-12-22T22:51:01.739781",
+  "timestamp": "2026-12-23T05:26:09.792872",
   "stocks": {
     "NVDA": {
-      "price": 134.93,
-      "change_pct": -4.6,
+      "price": NaN,
+      "change_pct": NaN,
       "volume_ratio": 0.69,
-      "five_day_change_pct": 13.18,
+      "five_day_change_pct": NaN,
       "alert": false
     },
     "META": {
-      "price": 732.04,
-      "change_pct": 1.32,
+      "price": NaN,
+      "change_pct": NaN,
       "volume_ratio": 0.76,
-      "five_day_change_pct": 11.3,
+      "five_day_change_pct": NaN,
       "alert": false
     },
     "MSFT": {
-      "price": 458.91,
-      "change_pct": 0.03,
+      "price": NaN,
+      "change_pct": NaN,
       "volume_ratio": 0.55,
-      "five_day_change_pct": 8.67,
+      "five_day_change_pct": NaN,
       "alert": false
     },
     "GOOGL": {
-      "price": 289.92,
-      "change_pct": -0.08,
+      "price": NaN,
+      "change_pct": NaN,
       "volume_ratio": 0.58,
-      "five_day_change_pct": 10.42,
+      "five_day_change_pct": NaN,
       "alert": false
     },
     "AMZN": {
-      "price": 272.83,
-      "change_pct": 1.19,
+      "price": NaN,
+      "change_pct": NaN,
       "volume_ratio": 0.89,
-      "five_day_change_pct": 8.75,
+      "five_day_change_pct": NaN,
       "alert": false
     },
     "ORCL": {
-      "price": 118.06,
-      "change_pct": -2.41,
+      "price": NaN,
+      "change_pct": NaN,
       "volume_ratio": 0.53,
-      "five_day_change_pct": 8.99,
+      "five_day_change_pct": NaN,
       "alert": false
     },
     "SOXX": {
-      "price": 140.61,
-      "change_pct": -4.68,
+      "price": NaN,
+      "change_pct": NaN,
       "volume_ratio": 1.23,
-      "five_day_change_pct": 9.51,
+      "five_day_change_pct": NaN,
       "alert": false
     },
     "MU": {
-      "price": 773.91,
-      "change_pct": -3.26,
+      "price": NaN,
+      "change_pct": NaN,
       "volume_ratio": 0.62,
-      "five_day_change_pct": 4.12,
+      "five_day_change_pct": NaN,
       "alert": false
     }
   },
   "gpu": {
     "current": {
-      "H100 SXM": 2.67,
-      "H200": 5.3,
-      "B200": 7.86,
-      "A100 SXM4": 0.94
+      "H100 SXM": 2.54,
+      "H200": 5.01,
+      "B200": 7.9,
+      "A100 SXM4": 0.9
     },
     "alerts": [],
     "history_points": 1
@@ -105,9 +105,9 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
           "is_new": true,
           "keyword_hits": [
-            "estimated\\s+useful\\s+lives",
+            "depreciation\\s+(?:period|schedule|expense)",
             "useful\\s+life",
-            "depreciation\\s+(?:period|schedule|expense)"
+            "estimated\\s+useful\\s+lives"
           ]
         },
         {
@@ -157,13 +157,13 @@
       ]
     },
     "alerts": [
-      "SEC ORCL | Nowy 10-Q (2026-12-15) zawiera frazy związane z amortyzacją: estimated\\s+useful\\s+lives, useful\\s+life, depreciation\\s+(?:period|schedule|expense)\nLink: https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+      "SEC ORCL | Nowy 10-Q (2026-12-15) zawiera frazy związane z amortyzacją: depreciation\\s+(?:period|schedule|expense), useful\\s+life, estimated\\s+useful\\s+lives\nLink: https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
       "SEC NVDA | Nowy 10-Q (2026-12-09) zawiera frazy związane z amortyzacją: useful\\s+life, write[- ]?down\nLink: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
       "SEC MU | Nowy 10-Q (2026-12-18) zawiera frazy związane z amortyzacją: depreciation\\s+(?:period|schedule|expense)\nLink: https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
     ]
   },
   "all_alerts": [
-    "SEC ORCL | Nowy 10-Q (2026-12-15) zawiera frazy związane z amortyzacją: estimated\\s+useful\\s+lives, useful\\s+life, depreciation\\s+(?:period|schedule|expense)\nLink: https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+    "SEC ORCL | Nowy 10-Q (2026-12-15) zawiera frazy związane z amortyzacją: depreciation\\s+(?:period|schedule|expense), useful\\s+life, estimated\\s+useful\\s+lives\nLink: https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
     "SEC NVDA | Nowy 10-Q (2026-12-09) zawiera frazy związane z amortyzacją: useful\\s+life, write[- ]?down\nLink: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
     "SEC MU | Nowy 10-Q (2026-12-18) zawiera frazy związane z amortyzacją: depreciation\\s+(?:period|schedule|expense)\nLink: https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
   ]
