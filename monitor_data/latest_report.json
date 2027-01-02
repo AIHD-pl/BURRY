@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T05:29:21.120527",
+  "timestamp": "2027-01-02T13:17:32.471617",
   "stocks": {
     "NVDA": {
       "price": 134.85,
@@ -60,10 +60,10 @@
   },
   "gpu": {
     "current": {
-      "H100 SXM": 2.53,
-      "H200": 4.74,
-      "B200": 7.33,
-      "A100 SXM4": 0.91
+      "H100 SXM": 2.58,
+      "H200": 4.87,
+      "B200": 7.53,
+      "A100 SXM4": 0.85
     },
     "alerts": [],
     "history_points": 1
@@ -89,8 +89,8 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
           "is_new": true,
           "keyword_hits": [
-            "depreciation\\s+(?:period|schedule|expense)",
             "useful\\s+life",
+            "depreciation\\s+(?:period|schedule|expense)",
             "estimated\\s+useful\\s+lives"
           ]
         },
@@ -123,12 +123,12 @@
       ]
     },
     "alerts": [
-      "SEC ORCL | Nowy 10-Q (2026-12-15) zawiera frazy związane z amortyzacją: depreciation\\s+(?:period|schedule|expense), useful\\s+life, estimated\\s+useful\\s+lives\nLink: https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+      "SEC ORCL | Nowy 10-Q (2026-12-15) zawiera frazy związane z amortyzacją: useful\\s+life, depreciation\\s+(?:period|schedule|expense), estimated\\s+useful\\s+lives\nLink: https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
       "SEC MU | Nowy 10-Q (2026-12-18) zawiera frazy związane z amortyzacją: depreciation\\s+(?:period|schedule|expense)\nLink: https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
     ]
   },
   "all_alerts": [
-    "SEC ORCL | Nowy 10-Q (2026-12-15) zawiera frazy związane z amortyzacją: depreciation\\s+(?:period|schedule|expense), useful\\s+life, estimated\\s+useful\\s+lives\nLink: https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+    "SEC ORCL | Nowy 10-Q (2026-12-15) zawiera frazy związane z amortyzacją: useful\\s+life, depreciation\\s+(?:period|schedule|expense), estimated\\s+useful\\s+lives\nLink: https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
     "SEC MU | Nowy 10-Q (2026-12-18) zawiera frazy związane z amortyzacją: depreciation\\s+(?:period|schedule|expense)\nLink: https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
   ]
 }
